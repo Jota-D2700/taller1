@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HelloAndroidGuerreroJuanDiego</string>
+    <string name="btn_saludar_text">Saludar</string>
+</resources>
